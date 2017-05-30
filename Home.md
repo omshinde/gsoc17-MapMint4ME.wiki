@@ -2,7 +2,7 @@ Welcome to the gsoc17-MapMint4ME wiki!
 
 ### Let's track-
 Day 1: 30/05/2017
-* Studied about Table Module and Interoperability concepts. Links are shared in the references.
+* Studied about Table Module and Interoperability concepts.
 * Task for upcoming days- Modify the table module [mm_tables.ftypes](https://github.com/mapmint/mapmint/blob/master/template/sql/tables.sql#L28) so that it can work properly with MapMint4ME.
 
 ### References
