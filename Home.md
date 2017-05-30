@@ -7,5 +7,6 @@ This are the links which I found useful.
 * [Android references](https://developer.android.com/index.html)
 * [Styling Android](https://blog.stylingandroid.com/)
 * [Vocab glossary for Android](https://developers.google.com/android/for-all/vocab-words/?hl=en)
+* [MapMint presentation 2012](https://pt.slideshare.net/djayzen/mapmint-foss4gcee-2012-presentation)
 
 Note: The project is under development and the wiki will be updated regularly. So, keep visiting! :)
