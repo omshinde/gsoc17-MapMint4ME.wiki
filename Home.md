@@ -1,12 +1,17 @@
 Welcome to the gsoc17-MapMint4ME wiki!
 
 ### Let's track-
-Day 1: 30/05/2017
+Week 1: 31/05/2017 - 04/06/2017
 * Studied about Table Module and Interoperability concepts.
-* Task for upcoming days- Modify the table module [mm_tables.ftypes](https://github.com/mapmint/mapmint/blob/master/template/sql/tables.sql#L28) so that it can work properly with MapMint4ME.
-
-Day 2: 31/05/2017
 * Worked upon and fixed the error I was getting in the Distiller mode. 
+* Studied the user guide of MapMint for a complete understanding of the modules.
+* Did some data mining and found workshops featuring MapMint, ZOO-project, and MapServer. Checked some of the workshops.
+* Rectified the error with the Distiller module. This ticket helped in solving the error.
+* Continued studying Android development and concepts of JAVA. 
+
+* Task for upcoming days- 
+  1. The primary task, for now, is to publish the local data of my region using MapMint.
+  2. Modify the table module [mm_tables.ftypes](https://github.com/mapmint/mapmint/blob/master/template/sql/tables.sql#L28) so that it can work properly with MapMint4ME.
 
 ### References
 This are the links which I found useful.
