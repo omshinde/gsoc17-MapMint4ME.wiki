@@ -14,7 +14,7 @@ Week 1: 31/05/2017 - 04/06/2017
   2. Modify the table module [mm_tables.ftypes](https://github.com/mapmint/mapmint/blob/master/template/sql/tables.sql#L28) so that it can work properly with MapMint4ME.
 
 Week 2: 05/06/2017 - 11/06/2017
-* Published local data of **Mumbai, India** and **IIT Bombay, India** using MapMint.
+* Published local data of **Mumbai, India** and **IIT Bombay, India** using MapMint. More information can be obtained by referring to the following [link](https://github.com/mapmint/mapmint/issues/8).
 * Setup the Tables and Importers module of MapMint.
 
 * Task for upcoming days- 
