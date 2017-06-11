@@ -6,15 +6,22 @@ Week 1: 31/05/2017 - 04/06/2017
 * Worked upon and fixed the error I was getting in the Distiller mode. 
 * Studied the user guide of MapMint for a complete understanding of the modules.
 * Did some data mining and found workshops featuring MapMint, ZOO-project, and MapServer. Checked some of the workshops.
-* Rectified the error with the Distiller module. This ticket helped in solving the error.
+* Rectified the error with the Distiller module.
 * Continued studying Android development and concepts of JAVA. 
 
 * Task for upcoming days- 
   1. The primary task, for now, is to publish the local data of my region using MapMint.
   2. Modify the table module [mm_tables.ftypes](https://github.com/mapmint/mapmint/blob/master/template/sql/tables.sql#L28) so that it can work properly with MapMint4ME.
 
+Week 2: 05/06/2017 - 11/06/2017
+* Published local data of **Mumbai, India** and **IIT Bombay, India** using MapMint.
+* Setup the Tables and Importers module of MapMint.
+
+* Task for upcoming days- 
+  1. The primary task, for now, is to publish the tables using the Tables module using MapMint and access them from MapMint4ME.
+
 ### References
-This are the links which I found useful.
+These are the links which I found useful.
 
 * [Course on Android development for Beginners](https://classroom.udacity.com/courses/ud837)
 * [Android references](https://developer.android.com/index.html)
