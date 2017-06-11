@@ -29,4 +29,5 @@ These are the links which I found useful.
 * [Vocab glossary for Android](https://developers.google.com/android/for-all/vocab-words/?hl=en)
 * [MapMint presentation 2012](https://pt.slideshare.net/djayzen/mapmint-foss4gcee-2012-presentation)
 
+The project wiki link is: [Wiki](https://wiki.osgeo.org/wiki/GSoC_17:_Add_Audio,_Video_and_SOS_input_support_in_MapMint4ME).
 Note: The project is under development and the wiki will be updated regularly. So, keep visiting! :)
