@@ -20,6 +20,12 @@ Week 2: 05/06/2017 - 11/06/2017
 * Task for upcoming days- 
   1. The primary task, for now, is to publish the tables using the Tables module using MapMint and access them from MapMint4ME.
 
+Week 2: 11/06/2017 - 18/06/2017
+* Published tables using Table Module of the MapMint successfully. 
+
+* Task for upcoming days- 
+  1. The published modules should be edited from the web interface (MapMint) as well as MapMint4ME. So, I have to create edition forms using Tables module and access it from MapMint4ME. Also, some issues are needed to be resolved for the same. 
+
 ### References
 These are the links which I found useful.
 
