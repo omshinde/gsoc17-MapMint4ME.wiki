@@ -27,7 +27,7 @@ Week 3: 12/06/2017 - 18/06/2017
   1. The published modules should be edited from the web interface (MapMint) as well as the Android application (MapMint4ME). So, I have to create **edition forms** using Tables module and access it from MapMint4ME. Also, some issues are needed to be resolved for the same. 
 
 Week 4: 19/06/2017 - 25/06/2017
-* Published tables using Table Module of the MapMint successfully and rectified the issues.
+* Published tables using Tables Module of the MapMint successfully and rectified the issues.
 * Edited the tables stored in the database from the Tables management module of the MapMint web instance. More information available at the [link](https://github.com/mapmint/mapmint/issues/9).
 * Setup the MapMint4ME application in the Android Studio. Setup and connected with the local server for importing tables from the app, so that they can be edited from web instance as well as Android application.
 
