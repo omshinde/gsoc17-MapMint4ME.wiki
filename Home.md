@@ -1,7 +1,7 @@
 Welcome to the gsoc17-MapMint4ME wiki!
 
 ### Let's track-
-Week 1: 31/05/2017 - 04/06/2017
+**Week 1**: 31/05/2017 - 04/06/2017
 * Studied about Table Module and Interoperability concepts.
 * Worked upon and fixed the error I was getting in the Distiller mode. 
 * Studied the user guide of MapMint for a complete understanding of the modules.
@@ -13,20 +13,20 @@ Week 1: 31/05/2017 - 04/06/2017
   1. The primary task, for now, is to publish the local data of my region using MapMint.
   2. Modify the table module [mm_tables.ftypes](https://github.com/mapmint/mapmint/blob/master/template/sql/tables.sql#L28) so that it can work properly with MapMint4ME.
 
-Week 2: 05/06/2017 - 11/06/2017
+**Week 2**: 05/06/2017 - 11/06/2017
 * Published local data of **Mumbai, India** and **IIT Bombay, India** using MapMint. More information can be obtained by referring to the following [link](https://github.com/mapmint/mapmint/issues/8).
 * Setup the Tables and Importers module of MapMint.
 
 * Task for upcoming days- 
   1. The primary task, for now, is to publish the tables using the Tables module using MapMint and access them from MapMint4ME.
 
-Week 3: 12/06/2017 - 18/06/2017
+**Week 3**: 12/06/2017 - 18/06/2017
 * Published tables using Table Module of the MapMint successfully. 
 
 * Task for upcoming days- 
   1. The published modules should be edited from the web interface (MapMint) as well as the Android application (MapMint4ME). So, I have to create **edition forms** using Tables module and access it from MapMint4ME. Also, some issues are needed to be resolved for the same. 
 
-Week 4: 19/06/2017 - 25/06/2017
+**Week 4**: 19/06/2017 - 25/06/2017
 * Published tables using Tables Module of the MapMint successfully and rectified the issues.
 * Edited the tables stored in the database from the Tables management module of the MapMint web instance. More information available at the [link](https://github.com/mapmint/mapmint/issues/9).
 * Setup the MapMint4ME application in the Android Studio. Setup and connected with the local server for importing tables from the app, so that they can be edited from web instance as well as Android application.
