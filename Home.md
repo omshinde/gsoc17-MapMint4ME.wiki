@@ -28,7 +28,7 @@ Week 3: 12/06/2017 - 18/06/2017
 
 Week 4: 19/06/2017 - 25/06/2017
 * Published tables using Table Module of the MapMint successfully and rectified the issues.
-* Edited the tables stored in the database from the Tables management module of the MapMint web instance. 
+* Edited the tables stored in the database from the Tables management module of the MapMint web instance. More information available at the [link](https://github.com/mapmint/mapmint/issues/9).
 * Setup the MapMint4ME application in the Android Studio. Setup and connected with the local server for importing tables from the app, so that they can be edited from web instance as well as Android application.
 
 * Task for upcoming days- 
