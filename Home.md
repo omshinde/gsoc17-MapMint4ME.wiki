@@ -43,6 +43,8 @@ These are the links which I found useful.
 * [Vocab glossary for Android](https://developers.google.com/android/for-all/vocab-words/?hl=en)
 * [MapMint presentation 2012](https://pt.slideshare.net/djayzen/mapmint-foss4gcee-2012-presentation)
 * [https://stackoverflow.com/questions/17529766/view-contents-of-database-file-in-android-studio](https://stackoverflow.com/questions/17529766/view-contents-of-database-file-in-android-studio)
+* [Reference for networking and connecting localhost from emulator](https://stackoverflow.com/questions/1720346/how-to-get-the-android-emulators-ip-address)
+
 
 The project wiki link is: [Wiki](https://wiki.osgeo.org/wiki/GSoC_17:_Add_Audio,_Video_and_SOS_input_support_in_MapMint4ME).
 
