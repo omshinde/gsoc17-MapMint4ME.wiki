@@ -42,6 +42,7 @@ These are the links which I found useful.
 * [Styling Android](https://blog.stylingandroid.com/)
 * [Vocab glossary for Android](https://developers.google.com/android/for-all/vocab-words/?hl=en)
 * [MapMint presentation 2012](https://pt.slideshare.net/djayzen/mapmint-foss4gcee-2012-presentation)
+* [https://stackoverflow.com/questions/17529766/view-contents-of-database-file-in-android-studio](https://stackoverflow.com/questions/17529766/view-contents-of-database-file-in-android-studio)
 
 The project wiki link is: [Wiki](https://wiki.osgeo.org/wiki/GSoC_17:_Add_Audio,_Video_and_SOS_input_support_in_MapMint4ME).
 
