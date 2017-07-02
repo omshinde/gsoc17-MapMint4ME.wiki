@@ -37,7 +37,7 @@ Welcome to the gsoc17-MapMint4ME wiki!
 Please read my experience of GSoC Phase 1 in my recent blog post- [Mint your Map with MapMint: Google Summer of Code 2017](http://rajatshinde.blogspot.in/2017/07/mint-your-map-with-mapmint-google.html)
 
 **Week 5**: 26/06/2017 - 02/07/2017
-* Setup the [https://github.com/OSGeo/zoo-project/blob/master/zoo-project/zoo-services/utils/status/cgi-env/GetStatus.zcfg](GetStatus) service for my emulated Android device using the [https://github.com/OSGeo/zoo-project/tree/master/zoo-project/zoo-services](ZOO-services).
+* Setup the [GetStatus](https://github.com/OSGeo/zoo-project/blob/master/zoo-project/zoo-services/utils/status/cgi-env/GetStatus.zcfg) service for my emulated Android device using the [ZOO-services](https://github.com/OSGeo/zoo-project/tree/master/zoo-project/zoo-services).
 
 * Task for upcoming days-
   1. Now, the primary task is to connect the server of development machine to the MM4ME application in the emulated device.
