@@ -41,7 +41,7 @@ Please read my experience of GSoC Phase 1 in my recent blog post- [Mint your Map
 
 * Task for upcoming days-
   1. Now, the primary task is to connect the server of development machine to the MM4ME application in the emulated device.
-  2. To setup the sensor module including Temperature sensor, humidity sensor and smoke sensor which will help in SOS input support in the MapMint4ME.
+  2. To setup the sensor module including Temperature sensor, Humidity sensor and Smoke sensor which will help in SOS input support in the MapMint4ME.
 
 ### References
 These are the links which I found useful.
