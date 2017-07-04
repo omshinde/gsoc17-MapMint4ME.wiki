@@ -54,6 +54,7 @@ These are the links which I found useful.
 * [https://stackoverflow.com/questions/17529766/view-contents-of-database-file-in-android-studio](https://stackoverflow.com/questions/17529766/view-contents-of-database-file-in-android-studio)
 * [Reference for networking and connecting localhost from emulator](https://stackoverflow.com/questions/1720346/how-to-get-the-android-emulators-ip-address)
 * [SQLite online Manager](https://sqliteonline.com/)- It can be used to see the details of your SQLite database online.
+* [Connecting Android emulated device to Localhost](http://www.bradcurtis.com/hosts-files-and-the-google-android-emulator/)
 
 
 The project wiki link is: [Wiki](https://wiki.osgeo.org/wiki/GSoC_17:_Add_Audio,_Video_and_SOS_input_support_in_MapMint4ME).
